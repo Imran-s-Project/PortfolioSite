@@ -76,6 +76,7 @@ export function SiteFooter({ locale, messages: m, settings }: { locale: Locale; 
               <ul role="list">
                 <li><Link href={home}>{m.nav.home}</Link></li>
                 <li><Link href={localizePath(locale, '/projects')}>{m.nav.projects}</Link></li>
+                <li><Link href={localizePath(locale, '/services')}>{m.nav.services}</Link></li>
                 <li><Link href={localizePath(locale, '/blog')}>{m.nav.blog}</Link></li>
                 <li><Link href={localizePath(locale, '/about')}>{m.nav.about}</Link></li>
                 <li><Link href={`${home}#contact`}>{m.nav.contact}</Link></li>

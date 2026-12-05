@@ -145,13 +145,15 @@ html[data-motion='off'] .orbit__a, html[data-motion='off'] .orbit__b { animation
 
 /* ── about / skills ── */
 .about__grid { display: grid; gap: 1.5rem; }
-.about__copy { display: grid; gap: 1rem; }
+.about__copy { display: grid; gap: 1rem; align-content: center; }
 .about__copy p { color: var(--text-dim); font-size: var(--fs-1); }
 .about__copy strong { color: var(--text); font-weight: 650; }
 .skills { display: grid; gap: 1.25rem; align-content: start; }
 .skills h3 { font-size: var(--fs-1); color: var(--accent); margin-bottom: 0.6rem; }
 .skills ul { display: flex; flex-wrap: wrap; gap: 0.45rem; list-style: none; padding: 0; }
-.skills li { padding: 0.3rem 0.8rem; border-radius: var(--radius-pill); border: 1px solid var(--border); background: var(--surface-2); font-size: var(--fs-0); font-weight: 550; }
+.skills li { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.3rem 0.8rem; border-radius: var(--radius-pill); border: 1px solid var(--border); background: var(--surface-2); font-size: var(--fs-0); font-weight: 550; }
+.skills li.skills__tech { padding-inline-start: 0.5rem; }
+.skills li svg { flex: none; width: 1.15rem; height: 1.15rem; }
 @media (min-width: 62rem) { .about__grid { grid-template-columns: 1.3fr 1fr; gap: 2.5rem; } }
 
 /* ── contact ── */

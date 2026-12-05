@@ -83,6 +83,7 @@ export function SiteHeader() {
   const items: Item[] = [
     { key: 'home', href: home, label: m.nav.home, current: isHome && !onContact },
     { key: 'projects', href: localizePath(locale, '/projects'), label: m.nav.projects, current: pathname.startsWith(localizePath(locale, '/projects')) },
+    { key: 'services', href: localizePath(locale, '/services'), label: m.nav.services, current: pathname.startsWith(localizePath(locale, '/services')) },
     { key: 'blog', href: localizePath(locale, '/blog'), label: m.nav.blog, current: pathname.startsWith(localizePath(locale, '/blog')) },
     { key: 'about', href: localizePath(locale, '/about'), label: m.nav.about, current: pathname.startsWith(localizePath(locale, '/about')) },
     { key: 'contact', href: `${home}#contact`, label: m.nav.contact, current: onContact }

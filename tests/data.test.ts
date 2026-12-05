@@ -54,10 +54,10 @@ describe('migrated data', () => {
   test('owner copy is intact and the CV file exists', () => {
     assert.equal(COPY.hero.name.en, 'Imran Ahmed');
     assert.equal(COPY.about.paragraphs.length, 3);
-    assert.equal(COPY.about.skills.length, 10);
+    assert.equal(COPY.about.skills.length, 16);
     assert.ok(readFileSync(new URL('../public/assets/imran_ahmed_cv.pdf', import.meta.url)).length > 10_000);
     assert.equal(PROJECT_FILTERS.length, 6);
-    assert.equal(SKILL_GROUPS.flatMap((g) => g.items).sort().join(), '0,1,2,3,4,5,6,7,8,9');
+    assert.deepEqual(SKILL_GROUPS.flatMap((g) => g.items).sort((a, b) => a - b), COPY.about.skills.map((_, i) => i));
   });
   test('inline markup replaced the legacy <strong> tags', () => {
     assert.ok(!JSON.stringify(COPY).includes('<strong>'));

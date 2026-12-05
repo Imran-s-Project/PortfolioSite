@@ -1,4 +1,5 @@
 import { Inline } from '@/components/shared/Inline';
+import { TechLogo, techIdForLabel } from '@/components/shared/TechIcons';
 import { COPY, SKILL_GROUPS } from '@/data/site-data';
 import type { Messages } from '@/i18n';
 import type { Locale } from '@/types';
@@ -22,7 +23,18 @@ export function AboutSection({ locale, messages: m, id = 'about', headingLevel =
               {SKILL_GROUPS.map((g) => (
                 <div key={g.name.en}>
                   <h3>{g.name[locale]}</h3>
-                  <ul>{g.items.map((i) => <li key={i}>{a.skills[i]}</li>)}</ul>
+                  <ul>
+                    {g.items.map((i) => {
+                      const label = a.skills[i] ?? '';
+                      const tech = techIdForLabel(label);
+                      return (
+                        <li key={i} className={tech ? 'skills__tech' : undefined}>
+                          {tech && <TechLogo id={tech} size={18} />}
+                          {label}
+                        </li>
+                      );
+                    })}
+                  </ul>
                 </div>
               ))}
             </div>

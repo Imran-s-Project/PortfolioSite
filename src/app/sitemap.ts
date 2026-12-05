@@ -17,6 +17,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   return [
     ...entry('/', undefined, 1),
     ...entry('/projects', undefined, 0.9),
+    ...entry('/services', undefined, 0.8),
     ...entry('/blog', undefined, 0.8),
     ...entry('/about', undefined, 0.6),
     ...entry('/privacy', undefined, 0.2),

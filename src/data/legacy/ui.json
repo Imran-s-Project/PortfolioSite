@@ -103,37 +103,61 @@
   },
   "groups": [
     {
-      "bn": "ফ্রন্টএন্ড",
-      "en": "Frontend",
+      "bn": "প্রোগ্রামিং ল্যাঙ্গুয়েজ",
+      "en": "Programming Languages",
       "i": [
         0,
-        6,
+        1,
+        2
+      ]
+    },
+    {
+      "bn": "ফ্রন্টএন্ডের মৌলিক প্রযুক্তি",
+      "en": "Frontend Fundamentals",
+      "i": [
+        3,
+        4
+      ]
+    },
+    {
+      "bn": "ফ্রেমওয়ার্ক ও লাইব্রেরি",
+      "en": "Frameworks & Libraries",
+      "i": [
         5,
-        9
+        6
+      ]
+    },
+    {
+      "bn": "ডেভেলপমেন্ট টুলস",
+      "en": "Development Tools",
+      "i": [
+        7
       ]
     },
     {
       "bn": "ফায়ারবেস ও ডেটা",
       "en": "Firebase & Data",
       "i": [
-        1,
-        2,
-        4
+        8,
+        9,
+        10
       ]
     },
     {
       "bn": "ওয়েব প্ল্যাটফর্ম",
       "en": "Web Platform",
       "i": [
-        3,
-        7,
-        8
+        11,
+        12,
+        13,
+        14,
+        15
       ]
     }
   ],
   "footerDesc": {
-    "bn": "ভ্যানিলা জাভাস্ক্রিপ্ট ও ফায়ারবেস দিয়ে তৈরি ওয়েব প্রজেক্টের সংগ্রহ।",
-    "en": "A collection of web projects built with vanilla JavaScript and Firebase."
+    "bn": "ইমরান আহমেদের পোর্টফোলিও — টাইপস্ক্রিপ্ট, রিঅ্যাক্ট ও নেক্সট.জেএস দিয়ে আধুনিক ও রেসপনসিভ ওয়েব অভিজ্ঞতা তৈরি করেন এক ইন্ডিপেন্ডেন্ট ওয়েব ডেভেলপার।",
+    "en": "Portfolio of Imran Ahmed — an independent web developer building modern, responsive web experiences with TypeScript, React and Next.js."
   },
   "explore": {
     "bn": "নেভিগেশন",

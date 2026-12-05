@@ -1,7 +1,7 @@
 {
   "site": {
     "title": "Imran Ahmed — Web Developer",
-    "description": "Imran Ahmed — Independent web developer building premium PWAs, Quran apps, and browser-based tools with vanilla JavaScript and Firebase.",
+    "description": "Imran Ahmed — Independent web developer working with TypeScript, React and Next.js, with a portfolio of PWAs, Quran apps and browser-based tools.",
     "email": "project.developer.tech@gmail.com",
     "resumeUrl": "assets/imran-ahmed-cv.pdf",
     "showcaseVideoUrl": "/ad.vd/imran's.mp4"
@@ -44,8 +44,8 @@
         "en": "Imran Ahmed"
       },
       "tagline": {
-        "bn": "ওয়েব অভিজ্ঞতা তৈরি করি — কুরআন অ্যাপ থেকে শুরু করে পরীক্ষা প্ল্যাটফর্ম পর্যন্ত, প্রতিটি লাইন ভ্যানিলা জাভাস্ক্রিপ্ট আর ফায়ারবেস দিয়ে, কোনো ফ্রেমওয়ার্ক ছাড়াই।",
-        "en": "I build web experiences — from Quran apps to exam platforms — every line written in vanilla JavaScript and Firebase, no frameworks, no shortcuts."
+        "bn": "আমি ওয়েব অভিজ্ঞতা তৈরি করি — কুরআন অ্যাপ থেকে পরীক্ষা প্ল্যাটফর্ম পর্যন্ত। বর্তমানে কাজ করি টাইপস্ক্রিপ্ট, রিঅ্যাক্ট ও নেক্সট.জেএস নিয়ে, লক্ষ্য পরিচ্ছন্ন কোড, রেসপনসিভ ইন্টারফেস ও পারফরম্যান্স।",
+        "en": "I build web experiences, from Quran apps to exam platforms. Today I work with TypeScript, React and Next.js, with a focus on clean code, responsive interfaces and performance."
       },
       "ctaPrimary": {
         "bn": "প্রজেক্টগুলো দেখুন",
@@ -85,16 +85,16 @@
       },
       "paragraphs": [
         {
-          "bn": "পৃথিবীতে সকলের নেশা এক না ওয়েব ডিজাইন এবং ওয়েব বিল্ডিং সহ সকল কাজ আমি আমার জীবনের সবচেয়ে বেশি গুরুত্ব সহকারে করে থাকি আলহামদুলিল্লাহ্ আল্লাহ্ ভরসা। ** আধুনিক জাভা স্ক্রিপ্ট,আধুনিক সিএসএস ও এইচটিএমএল সহ ব্যাকএন্ড হিসেবে ফায়ার ডাটাবেজ এবং ইমেইল যেএস ** দিয়ে শুরু থেকে শেষ পর্যন্ত ফিচার-সমৃদ্ধ পিডব্লিউএ এবং ব্রাউজার-বেজড টুল তৈরি করি — প্রতিটি মডিউল নিজের হাতে গঠন করা।",
-          "en": "Not everyone in the world has the same addiction. I take all the work, including web design and web building, with the utmost seriousness in my life. Alhamdulillah, trust in Allah. **Modern JavaScript, modern CSS and HTML, along with Firebase and email JS as backends** — every module hand-structured."
+          "bn": "আমি একজন ওয়েব ডেভেলপার। আধুনিক ওয়েব ডেভেলপমেন্ট আমার আগ্রহের জায়গা, আর ব্রাউজারের জন্য পরিষ্কার, দ্রুত ও নির্ভরযোগ্য কিছু তৈরি করতেই আমার ভালো লাগে। আমি **টাইপস্ক্রিপ্ট ও জাভাস্ক্রিপ্ট** নিয়ে কাজ করি, **রিঅ্যাক্ট ও নেক্সট.জেএস** দিয়ে ইন্টারফেস বানাই, আর তার নিচের এইচটিএমএল ও সিএসএস যত্ন নিয়ে লিখি। প্রয়োজন হলে ডেভেলপমেন্ট ও বিল্ড টুল হিসেবে ভাইট ব্যবহার করি।",
+          "en": "I’m a web developer who enjoys building clear, fast and dependable things for the browser. I work with **TypeScript and JavaScript**, build interfaces with **React and Next.js**, and write the HTML and CSS underneath them with care. When a project calls for it, Vite is my development and build tool."
         },
         {
-          "bn": "আমার কাজের পরিধি একটা বাংলা কুরআন অ্যাপ থেকে শুরু করে একটা পূর্ণাঙ্গ কোলাবোরেটিভ ওয়েব আইডিই, একটা কমিউনিটি ফাউন্ডেশনের ওয়েবসাইট এবং ফায়ারবেস-চালিত এক্সাম প্ল্যাটফর্ম সহ বিভিন্ন টেক রিলেটেড আইডিয়া প্রয়োগ করে সাইট কে আরো বেশি স্ট্রং করে তোলাই আমার কাজ যা ইউজার এর জন্য বলো কিছু উপহার দেওয়া আমার চিন্তা দ্বারা।",
-          "en": "My work ranges from a Bengali Quran app to a full-fledged collaborative web IDE, a community foundation website, and a Firebase-powered exam platform. My job is to make the site stronger by implementing various tech-related ideas, which are my thoughts on giving something back to the user."
+          "bn": "পাইথন দিয়ে স্ক্রিপ্ট, ইউটিলিটি ও অটোমেশনের কাজও করি। কাজ যে ভাষাতেই হোক, লক্ষ্য থাকে পরিচ্ছন্ন ও সহজে পড়া যায় এমন কোড, যেকোনো স্ক্রিনে মানানসই রেসপনসিভ লেআউট, সহজে ব্যবহারযোগ্য ইন্টারফেস এবং দ্রুত লোড হওয়া পেজ।",
+          "en": "I also write Python for scripts, utilities and automation. Whatever the language, I aim for clean, readable code, responsive layouts that work on any screen, interfaces that are easy to use, and pages that load quickly."
         },
         {
-          "bn": "ওয়েবসাইট তৈরি করতে বিশ্বাস এবং যেই ভাষা হোক সেইটা নিয়েই কাজ শুরু করা যা নিজে কে অভিজ্ঞতা করে তোলে",
-          "en": "Trust in building a website and starting with whatever language you choose is what makes you an expert."
+          "bn": "আমার কাজের পরিধি একটি বাংলা কুরআন অ্যাপ ও একটি কোলাবোরেটিভ ওয়েব আইডিই থেকে শুরু করে একটি কমিউনিটি ফাউন্ডেশনের ওয়েবসাইট ও একটি এক্সাম প্ল্যাটফর্ম পর্যন্ত। প্রতিটি প্রজেক্টে আমি শুরু করি ব্যবহারকারীর প্রয়োজন থেকে, আর কোড এমনভাবে সাজাই যাতে পরে সহজে রক্ষণাবেক্ষণ করা যায়।",
+          "en": "My work ranges from a Bangla Quran app and a collaborative web IDE to a community foundation website and an exam platform. In each project I start from what the people using it need, and keep the code easy to maintain afterwards."
         }
       ],
       "skillsLabel": {
@@ -102,16 +102,22 @@
         "en": "My work and types of work"
       },
       "skills": [
-        "JavaScript (ES2023)",
-        "Firebase & Firestore database",
-        "Firebase authentication",
-        "PWA register",
-        "IndexedDB data management",
-        "Canvas API config",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "HTML",
+        "CSS",
+        "React",
+        "Next.js",
+        "Vite",
+        "Firebase & Firestore",
+        "Firebase Authentication",
+        "IndexedDB",
+        "PWA",
+        "Canvas API",
         "Web Components",
-        "GitHub OAuth & Pages",
         "Performance Tuning",
-        "Modern UI-UX"
+        "Modern UI/UX"
       ]
     },
     "projectsSection": {

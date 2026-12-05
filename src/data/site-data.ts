@@ -30,8 +30,8 @@ export const DEFAULT_SETTINGS: SiteSettings = {
   seo: {
     titleTemplate: '%s | Imran Ahmed',
     description: {
-      bn: 'ইমরান আহমেদ — ইন্ডিপেন্ডেন্ট ওয়েব ডেভেলপার। ভ্যানিলা জাভাস্ক্রিপ্ট ও ফায়ারবেস দিয়ে তৈরি দশটি লাইভ প্রজেক্ট, কেস স্টাডি ও ব্লগ।',
-      en: 'Imran Ahmed — independent web developer. Ten live projects built with vanilla JavaScript and Firebase, with case studies and a blog.'
+      bn: 'ইমরান আহমেদ — ইন্ডিপেন্ডেন্ট ওয়েব ডেভেলপার। টাইপস্ক্রিপ্ট, রিঅ্যাক্ট ও নেক্সট.জেএস নিয়ে কাজ করি। পিডব্লিউএ, কুরআন অ্যাপ ও ওয়েব টুলসহ দশটি লাইভ প্রজেক্ট, কেস স্টাডি ও ব্লগ।',
+      en: 'Imran Ahmed — independent web developer working with TypeScript, React and Next.js. Ten live projects (PWAs, Quran apps, web tools), case studies and a blog.'
     },
     ogImage: '/og/og-default.png',
     noindex: false

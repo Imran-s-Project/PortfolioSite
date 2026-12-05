@@ -24,7 +24,7 @@ describe('footer, both languages', () => {
 
     test(`${locale}: page links go to this language, the invitation goes to the contact form`, () => {
       const links = anchors(html).map((a) => attr(a.attrs, 'href'));
-      for (const path of ['/', '/projects', '/blog', '/about', '/privacy']) assert.ok(links.includes(localizePath(locale, path)), path);
+      for (const path of ['/', '/projects', '/services', '/blog', '/about', '/privacy']) assert.ok(links.includes(localizePath(locale, path)), path);
       assert.equal(links.filter((h) => h === `${localizePath(locale, '/')}#contact`).length, 2, 'the invitation button and the "Contact" link');
       assert.ok(links.includes('/sitemap.xml'));
     });
